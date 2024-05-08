@@ -13,38 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Warden Reports/2024-05-07_PizzaDelivery_Kam.md",
                 "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "38092d5648780fea",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PCs/Doobie The Lesser.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "725f78672b0ce961",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PCs/Doobie The Lesser.md",
-                "mode": "preview",
                 "source": false
               }
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -110,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "PCs/Doobie The Lesser.md",
+                "file": "Warden Reports/2024-05-07_PizzaDelivery_Kam.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "PCs/Doobie The Lesser.md",
+                "file": "Warden Reports/2024-05-07_PizzaDelivery_Kam.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "PCs/Doobie The Lesser.md"
+                "file": "Warden Reports/2024-05-07_PizzaDelivery_Kam.md"
               }
             }
           }
@@ -171,13 +146,27 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "725f78672b0ce961",
+  "active": "52dfbfe08bf87f3c",
   "lastOpenFiles": [
-    "PCs/00 Player Masterlist.md",
+    "Home.md",
+    "Warden Reports/2024-05-07_PizzaDelivery_Kam.md",
+    "Warden Reports",
     "PCs/Doobie The Lesser.md",
+    "NPCs/Arkady.md",
+    "Floors/Floor 1 - RECEPTION & HABITATION.md",
+    "Floors/Floor 2 - EDEN.md",
+    "Floors/Floor 3 - THE FACTORY.md",
+    "Floors/Floor 4 - HUMAN EMULATION LABS.md",
+    "Floors/Floor 5 - THE AI CORE.md",
+    "Assets/Mothership-cloudbank-exterior-2.jpg",
+    "Assets/Mothership-cloudbank-exterior-1.jpg",
+    "Floors/Floor 6 - ENGINEERING & SUPPORT.md",
+    "PCs/00 Player Masterlist.md",
+    "Assets/NPC_Arkady.png",
+    "Assets/2024-05-07-16:47:11-screenshot.png",
+    "Assets",
     "NPCs",
     "PCs",
-    "Floors",
-    "Home.md"
+    "Floors"
   ]
 }
