@@ -13,13 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Floors/Floor 6 - ENGINEERING & SUPPORT.md",
+                "file": "Warden Reports/MissionVault/000_Kam_Example-Mission.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "fdf84e4cf20a167a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rules and Philosophy/Economy.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Floors/Floor 6 - ENGINEERING & SUPPORT.md",
+                "file": "Rules and Philosophy/Economy.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Floors/Floor 6 - ENGINEERING & SUPPORT.md",
+                "file": "Rules and Philosophy/Economy.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Floors/Floor 6 - ENGINEERING & SUPPORT.md"
+                "file": "Rules and Philosophy/Economy.md"
               }
             }
           }
@@ -146,8 +159,16 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "52dfbfe08bf87f3c",
+  "active": "fdf84e4cf20a167a",
   "lastOpenFiles": [
+    "Rules and Philosophy/House Rules.md",
+    "Rules and Philosophy/Mission Tags.md",
+    "Rules and Philosophy/Economy.md",
+    "Home.md",
+    "HouseRules.txt",
+    "Rules and Philosophy",
+    "Warden Reports/MissionVault/000_Kam_Example-Mission.md",
+    "Floors/Floor 6 - ENGINEERING & SUPPORT.md",
     "Floors/Floor 5 - THE AI CORE.md",
     "Floors/Floor 4 - HUMAN EMULATION LABS.md",
     "Floors/Floor 3 - THE FACTORY.md",
@@ -156,9 +177,7 @@
     "NPCs/00 NPC Masterlist.md",
     "PCs/Doobie The Lesser.md",
     "PCs/00 Player Masterlist.md",
-    "Floors/Floor 6 - ENGINEERING & SUPPORT.md",
     "Warden Reports/After Mission Reports.md",
-    "Home.md",
     "Warden Reports/MissionVault",
     "NPCs/MONARCH.md",
     "Assets/Mothership-cloudbank-exterior-1.jpg",
