@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MissionVault/000_Kam_Example-Mission.md",
+                "file": "MissionVault/000_WardenName_Example-Mission.md",
                 "mode": "source",
                 "source": false
               }
@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rules and Philosophy/Airlocks.md",
+                "file": "MissionVault/002_Kam_Escape-Pod-Airlock.md",
                 "mode": "source",
                 "source": false
               }
@@ -98,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Rules and Philosophy/Airlocks.md",
+                "file": "MissionVault/002_Kam_Escape-Pod-Airlock.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Rules and Philosophy/Airlocks.md",
+                "file": "MissionVault/002_Kam_Escape-Pod-Airlock.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Rules and Philosophy/Airlocks.md"
+                "file": "MissionVault/002_Kam_Escape-Pod-Airlock.md"
               }
             }
           }
@@ -162,9 +162,10 @@
   "active": "fdf84e4cf20a167a",
   "lastOpenFiles": [
     "MissionVault/001_Kam_Ratatouille.md",
+    "MissionVault/002_Kam_Escape-Pod-Airlock.md",
+    "MissionVault/000_WardenName_Example-Mission.md",
     "Rules and Philosophy/Airlocks.md",
     "Rules and Philosophy/Mission Tags.md",
-    "MissionVault/000_Kam_Example-Mission.md",
     "Rules and Philosophy/Economy.md",
     "Rules and Philosophy/House Rules.md",
     "Home.md",
