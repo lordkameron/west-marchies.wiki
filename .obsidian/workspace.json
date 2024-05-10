@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Warden Reports/MissionVault/000_Kam_Example-Mission.md",
+                "file": "MissionVault/000_Kam_Example-Mission.md",
                 "mode": "source",
                 "source": false
               }
@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rules and Philosophy/Economy.md",
+                "file": "Rules and Philosophy/Airlocks.md",
                 "mode": "source",
                 "source": false
               }
@@ -98,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Rules and Philosophy/Economy.md",
+                "file": "Rules and Philosophy/Airlocks.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Rules and Philosophy/Economy.md",
+                "file": "Rules and Philosophy/Airlocks.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Rules and Philosophy/Economy.md"
+                "file": "Rules and Philosophy/Airlocks.md"
               }
             }
           }
@@ -161,13 +161,15 @@
   },
   "active": "fdf84e4cf20a167a",
   "lastOpenFiles": [
-    "Rules and Philosophy/House Rules.md",
+    "MissionVault/001_Kam_Ratatouille.md",
+    "Rules and Philosophy/Airlocks.md",
     "Rules and Philosophy/Mission Tags.md",
+    "MissionVault/000_Kam_Example-Mission.md",
     "Rules and Philosophy/Economy.md",
+    "Rules and Philosophy/House Rules.md",
     "Home.md",
     "HouseRules.txt",
     "Rules and Philosophy",
-    "Warden Reports/MissionVault/000_Kam_Example-Mission.md",
     "Floors/Floor 6 - ENGINEERING & SUPPORT.md",
     "Floors/Floor 5 - THE AI CORE.md",
     "Floors/Floor 4 - HUMAN EMULATION LABS.md",
@@ -178,7 +180,7 @@
     "PCs/Doobie The Lesser.md",
     "PCs/00 Player Masterlist.md",
     "Warden Reports/After Mission Reports.md",
-    "Warden Reports/MissionVault",
+    "MissionVault",
     "NPCs/MONARCH.md",
     "Assets/Mothership-cloudbank-exterior-1.jpg",
     "Assets/Mothership-cloudbank-exterior-2.jpg",
