@@ -1,9 +1,10 @@
 Search and Rescue
 
-[HOOK - WIP]
+Arkady has a job for you! The last crew he sent down hasn't returned and Arkady is worried he may have sent them to their doom. Your job is two-fold:
+1. Find the lost divers, and bring them back to the Bell
+2. Recover the artifact they were sent to retrieve!
 
--2 Divers sent to get an Artifact out of storage for [[00 NPC Masterlist#ARKADY|Arkady]]
--They have been gone longer than necessary, and [[00 NPC Masterlist#ARKADY|Arkady]] needs the group to find the Divers and the artifact. ROLL
+The artifact in question is a small bag with a handful of spheres made from a rare material, its last known location was the storage room on the first floor. 
 
 **MISSION TYPE:** RETRIEVE 
 **CLIENT**: [[00 NPC Masterlist#ARKADY|ARKADY]]
