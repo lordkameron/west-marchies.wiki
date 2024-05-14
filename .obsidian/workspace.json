@@ -4,35 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "d2e487d360e6bb84",
+        "id": "ca983c6b896fa166",
         "type": "tabs",
         "children": [
           {
-            "id": "52dfbfe08bf87f3c",
+            "id": "2d399edd793cfb1d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MissionVault/000_WardenName_Example-Mission.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "fdf84e4cf20a167a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "MissionVault/002_Kam_Escape-Pod-Airlock.md",
+                "file": "Warden Reports/After Mission Reports.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MissionVault/002_Kam_Escape-Pod-Airlock.md",
+                "file": "Warden Reports/After Mission Reports.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "MissionVault/002_Kam_Escape-Pod-Airlock.md",
+                "file": "Warden Reports/After Mission Reports.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "MissionVault/002_Kam_Escape-Pod-Airlock.md"
+                "file": "Warden Reports/After Mission Reports.md"
               }
             }
           }
@@ -159,15 +146,19 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "fdf84e4cf20a167a",
+  "active": "2d399edd793cfb1d",
   "lastOpenFiles": [
+    "Rules and Philosophy/House Rules.md",
+    "Warden Reports/After Mission Reports.md",
+    "PCs/00 Player Masterlist.md",
+    "NPCs/00 NPC Masterlist.md",
+    "NPCs/MONARCH.md",
     "MissionVault/001_Kam_Ratatouille.md",
-    "MissionVault/002_Kam_Escape-Pod-Airlock.md",
     "MissionVault/000_WardenName_Example-Mission.md",
+    "MissionVault/002_Kam_Escape-Pod-Airlock.md",
     "Rules and Philosophy/Airlocks.md",
     "Rules and Philosophy/Mission Tags.md",
     "Rules and Philosophy/Economy.md",
-    "Rules and Philosophy/House Rules.md",
     "Home.md",
     "HouseRules.txt",
     "Rules and Philosophy",
@@ -177,12 +168,8 @@
     "Floors/Floor 3 - THE FACTORY.md",
     "Floors/Floor 2 - EDEN.md",
     "Floors/Floor 1 - RECEPTION & HABITATION.md",
-    "NPCs/00 NPC Masterlist.md",
     "PCs/Doobie The Lesser.md",
-    "PCs/00 Player Masterlist.md",
-    "Warden Reports/After Mission Reports.md",
     "MissionVault",
-    "NPCs/MONARCH.md",
     "Assets/Mothership-cloudbank-exterior-1.jpg",
     "Assets/Mothership-cloudbank-exterior-2.jpg",
     "Assets/NPC_Arkady.png",
