@@ -6,7 +6,7 @@
 **MISSION TYPE**: MAIN
 **CLIENT**: ARKADY
 **MAX DIVERS**: 4
-**LOCATION**: Floor 1 & 2
+**LOCATION**: [[Floor 1 - RECEPTION & HABITATION]] & [[Floor 2 - EDEN]]
 **PAY**: 200cr
 **ACTIVITY**: Low
 

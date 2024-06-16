@@ -4,7 +4,7 @@
 
 **CLIENT**: Arkady
 **MAX DIVERS**: 4
-**LOCATION**: Floor 2
+**LOCATION**: [[Floor 2 - EDEN]]
 **PAY**: 400cr
 **ACTIVITY**: High
 

@@ -1,29 +1,11 @@
+Mission: [[001_Kam_Ratatouille]]
 
-# YEAR-MN-DY_MissionName_DM
-| Player Roster | NPC Roster |
-| ------------- | ---------- |
-|               |            |
-|               |            |
-|               |            |
-|               |            |
-## What Happened
-- 
-## What Worked
-- 
-## What Didn't Work
-- 
-## Prep For Next Time
-
-
----
-# 2024-05-13_Ratatouille_Kam
-
-| Player Roster | NPC Roster |
-| ------------- | ---------- |
-| Tits McGee    | Arkady     |
-| Garth Rook    |            |
-|               |            |
-|               |            |
+| Player Roster | NPC Roster                   |
+| ------------- | ---------------------------- |
+| Tits McGee    | [[00 NPC Masterlist#ARKADY]] |
+| Garth Rook    |                              |
+|               |                              |
+|               |                              |
 
 ## What Happened
 - Tits failed a PANIC check after seeing the corpse hanging in the [22B RECEPTION] room.
