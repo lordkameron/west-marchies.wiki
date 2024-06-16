@@ -32,6 +32,8 @@ Haunted Cyborg Veteran Diver. More machine now than flesh. Clinging to their hum
 # MONARCH
 See [[MONARCH]]
 
+# THE CHOSEN KING
+See [[THE CHOSEN KING]]
 # THE MIND-THIEF
 An escaped Child-Android from HEL. Their sole goal is to destroy Monarch and it has built a tool specifically to that end: The Hell Box. 
 The Hell Box is small hard drive in the shape of a Rubik's Cube with a Personality I/O port. The hard drive contains a virtual simulation of Hell, custom designed by the Mind-Thief. Personalities/brainscans are constantly fed into the box, refining the virtual hellscape. 

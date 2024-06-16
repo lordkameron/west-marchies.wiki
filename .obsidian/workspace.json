@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Warden Reports/After Mission Reports.md",
+                "file": "MissionVault/004_Kam_Chosen-King.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Warden Reports/After Mission Reports.md",
+                "file": "MissionVault/004_Kam_Chosen-King.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Warden Reports/After Mission Reports.md",
+                "file": "MissionVault/004_Kam_Chosen-King.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Warden Reports/After Mission Reports.md"
+                "file": "MissionVault/004_Kam_Chosen-King.md"
               }
             }
           }
@@ -148,14 +148,19 @@
   },
   "active": "2d399edd793cfb1d",
   "lastOpenFiles": [
-    "Rules and Philosophy/House Rules.md",
-    "Warden Reports/After Mission Reports.md",
-    "PCs/00 Player Masterlist.md",
+    "MissionVault/000_WardenName_Example-Mission.md",
+    "MissionVault/001_Kam_Ratatouille.md",
+    "MissionVault/002_Kam_Escape-Pod-Airlock.md",
+    "MissionVault/003_Apollo_Search-and-Rescure.md",
+    "MissionVault/004_Kam_Chosen-King.md",
+    "NPCs/THE CHOSEN KING.md",
     "NPCs/00 NPC Masterlist.md",
     "NPCs/MONARCH.md",
-    "MissionVault/001_Kam_Ratatouille.md",
-    "MissionVault/000_WardenName_Example-Mission.md",
-    "MissionVault/002_Kam_Escape-Pod-Airlock.md",
+    "Assets/NPC_ChosenKing.png",
+    "Assets/2024-06-16-12:23:18-screenshot.png",
+    "Warden Reports/After Mission Reports.md",
+    "Rules and Philosophy/House Rules.md",
+    "PCs/00 Player Masterlist.md",
     "Rules and Philosophy/Airlocks.md",
     "Rules and Philosophy/Mission Tags.md",
     "Rules and Philosophy/Economy.md",
